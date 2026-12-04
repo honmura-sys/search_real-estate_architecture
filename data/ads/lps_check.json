@@ -1,0 +1,286 @@
+{
+ "https://www.shinwa-fudousan.com/verdy/tvnishimachi": {
+  "url": "https://www.shinwa-fudousan.com/verdy/tvnishimachi",
+  "status": 200,
+  "final_url": "https://www.shinwa-fudousan.com/verdy/tvnishimachi/",
+  "title": "【公式】トーレ・ヴェルディ[西町]｜福山市西町にヴェルディマンション誕生。｜ 信和不動産の新築分譲マンション「ヴェルディ」シリーズ",
+  "meta_pixel_ids": [
+   "3832977917010014"
+  ],
+  "meta_events": [
+   "PageView"
+  ],
+  "ga4": [
+   "G-3DJZD1XYJQ"
+  ],
+  "ua": [],
+  "google_ads": [
+   "AW-11413237541"
+  ],
+  "gtm": [
+   "GTM-T7P2ZXW3"
+  ],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [
+   "0120930579"
+  ],
+  "line": [],
+  "rsv": [
+   "https://apply.shinwa-fudousan.com/reserve/13198/"
+  ],
+  "forms": 0,
+  "words": [
+   "来場予約",
+   "資料請求",
+   "モデルルーム",
+   "LINE",
+   "お電話",
+   "お問い合わせ",
+   "資料請求",
+   "予約"
+  ],
+  "sns": [],
+  "recruit": [],
+  "blocked_hosts": [
+   "connect.facebook.net"
+  ]
+ },
+ "https://www.shinwa-fudousan.com/lp/fukuyamaarea/": {
+  "url": "https://www.shinwa-fudousan.com/lp/fukuyamaarea/",
+  "status": 200,
+  "final_url": "https://www.shinwa-fudousan.com/lp/fukuyamaarea/",
+  "title": "信和不動産｜福山エリア新築分譲マンション特集！",
+  "meta_pixel_ids": [
+   "1401686803800938"
+  ],
+  "meta_events": [
+   "PageView"
+  ],
+  "ga4": [
+   "G-8CLE7E8XTS"
+  ],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [
+   "GTM-PHQ4JHL"
+  ],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [
+   "0120-930-579"
+  ],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "採用",
+   "来場予約",
+   "資料請求",
+   "お問い合わせ",
+   "資料請求",
+   "予約"
+  ],
+  "sns": [],
+  "recruit": [],
+  "blocked_hosts": []
+ },
+ "https://www.leben-style.jp/search/lbn-fukuyama2/": {
+  "url": "https://www.leben-style.jp/search/lbn-fukuyama2/",
+  "status": 200,
+  "final_url": "https://www.leben-style.jp/search/lbn-fukuyama2/",
+  "title": "レーベン福山 ONE MAJESTY 【公式】タカラレーベンの新築分譲マンション",
+  "meta_pixel_ids": [
+   "219778422913416"
+  ],
+  "meta_events": [
+   "PageView"
+  ],
+  "ga4": [
+   "G-8WVSP8H2G4"
+  ],
+  "ua": [],
+  "google_ads": [
+   "AW-18594789956",
+   "AW-18411217263",
+   "AW-18190494096",
+   "AW-776676127",
+   "AW-16496032452",
+   "AW-18050733758",
+   "AW-18000686062",
+   "AW-11470312955",
+   "AW-18039592369",
+   "AW-16513514768",
+   "AW-17384262528",
+   "AW-16498337573",
+   "AW-17822862310",
+   "AW-17121144138",
+   "AW-17692086399",
+   "AW-16700668688",
+   "AW-17475513220",
+   "AW-16713919103",
+   "AW-1069805863",
+   "AW-955008328",
+   "AW-916918650",
+   "AW-18377333816",
+   "AW-18243293347",
+   "AW-10941310649",
+   "AW-347297150",
+   "AW-11131736690",
+   "AW-11053372132",
+   "AW-16520832367",
+   "AW-11452599462",
+   "AW-16583771844",
+   "AW-11426185571",
+   "AW-16583772547",
+   "AW-16631967726",
+   "AW-16700668687",
+   "AW-16638611836"
+  ],
+  "gtm": [
+   "GTM-NPWXRFLP",
+   "GTM-PFQNRNF"
+  ],
+  "line_tag": [
+   "8d06197a-c340-478c-8a2e-cf2916b68bb7",
+   "LINE Tagの通信あり"
+  ],
+  "other_tags": [
+   "Yahoo!広告タグ"
+  ],
+  "tel": [
+   "0120533253"
+  ],
+  "line": [
+   "https://liff.line.me/1645278921-kWRPP32q/?accountId=175kzonj",
+   "https://lin.ee/8hbj4mZ"
+  ],
+  "rsv": [
+   "https://www.leben-style.jp/search/lbn-fukuyama2/reservation.html"
+  ],
+  "forms": 0,
+  "words": [
+   "来場予約",
+   "資料請求",
+   "お問い合わせ",
+   "資料請求",
+   "予約"
+  ],
+  "sns": [
+   "https://www.youtube.com/@leben2592",
+   "https://www.instagram.com/leben_style_official/",
+   "https://liff.line.me/1645278921-kWRPP32q/",
+   "https://lin.ee/8hbj4mZ"
+  ],
+  "recruit": [],
+  "blocked_hosts": [
+   "fonts.googleapis.com",
+   "www.leben-style.jp",
+   "tag.ez-cx.com",
+   "connect.facebook.net"
+  ]
+ },
+ "https://www.384.co.jp/tm-fukuyama/": {
+  "url": "https://www.384.co.jp/tm-fukuyama/",
+  "status": 200,
+  "final_url": "https://www.384.co.jp/tm-fukuyama/",
+  "title": "【公式】ザ・マークスコート福山 | 福山市の新築・分譲マンション ｜ 穴吹工務店・JR西日本プロパティーズ・広島電鉄",
+  "meta_pixel_ids": [
+   "764835651787493",
+   "1270978629581468",
+   "299586924431428"
+  ],
+  "meta_events": [
+   "PageView"
+  ],
+  "ga4": [
+   "G-Y7DNV4LLF1",
+   "G-1XF44YSHX3"
+  ],
+  "ua": [
+   "UA-43644323-1"
+  ],
+  "google_ads": [
+   "AW-16772725591",
+   "AW-17894660981",
+   "AW-794405860",
+   "AW-949932702"
+  ],
+  "gtm": [
+   "GTM-KMX355W"
+  ],
+  "line_tag": [
+   "85f5eed2-dd5b-4fe2-8dd7-1f95cc59cb0d",
+   "d95c894a-2742-4420-b043-9819b3365b47",
+   "b662355a-6396-4293-8b5e-516a2b007636",
+   "LINE Tagの通信あり"
+  ],
+  "other_tags": [
+   "Yahoo!広告タグ",
+   "TikTokピクセル"
+  ],
+  "tel": [
+   "0120-384-215"
+  ],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "来場予約",
+   "資料請求",
+   "モデルルーム",
+   "見学会",
+   "お電話",
+   "お問い合わせ",
+   "資料請求",
+   "予約"
+  ],
+  "sns": [
+   "https://www.facebook.com/anabuki.co.jp"
+  ],
+  "recruit": [],
+  "blocked_hosts": [
+   "connect.facebook.net"
+  ]
+ },
+ "https://www.florence-m.jp/": {
+  "url": "https://www.florence-m.jp/",
+  "status": 200,
+  "final_url": "https://www.florence-m.jp/",
+  "title": "広島の新築分譲マンション フローレンスマンションシリーズの章栄不動産",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [
+   "G-KYHWRTHYN5"
+  ],
+  "ua": [
+   "UA-143811804-1"
+  ],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [
+   "0825458888"
+  ],
+  "line": [],
+  "rsv": [
+   "https://florence-m.jp/reserve/",
+   "https://florence-m.jp/reserve/?si=tsurumi36",
+   "https://florence-m.jp/reserve/?si=itsukaichi",
+   "https://florence-m.jp/reserve/?si=kurihara",
+   "https://florence-m.jp/reserve/?si=heiwakoen"
+  ],
+  "forms": 0,
+  "words": [
+   "資料請求",
+   "お問い合わせ",
+   "資料請求"
+  ],
+  "sns": [],
+  "recruit": [
+   "https://shoeicorp.co.jp/land-recruitment/"
+  ],
+  "blocked_hosts": []
+ }
+}

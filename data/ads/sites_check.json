@@ -1,0 +1,256 @@
+{
+ "https://www.naikaizosen.co.jp/": {
+  "url": "https://www.naikaizosen.co.jp/",
+  "status": 200,
+  "final_url": "https://www.naikaizosen.co.jp/",
+  "title": "内海造船株式会社 NAIKAI ZOSEN CORPORATION",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "採用",
+   "お問い合わせ"
+  ],
+  "sns": [],
+  "recruit": [
+   "https://www.naikaizosen.co.jp/recruit/",
+   "https://www.naikaizosen.co.jp/#",
+   "https://www.naikaizosen.co.jp/recruit/#data",
+   "https://www.naikaizosen.co.jp/recruit/#interview",
+   "https://www.naikaizosen.co.jp/recruit/#crosstalk",
+   "https://www.naikaizosen.co.jp/recruit/work/",
+   "https://www.naikaizosen.co.jp/recruit/training/",
+   "https://www.naikaizosen.co.jp/recruit/dormitory/"
+  ],
+  "blocked_hosts": []
+ },
+ "https://www.tsuneishi.co.jp/": {
+  "url": "https://www.tsuneishi.co.jp/",
+  "status": 200,
+  "final_url": "https://www.tsuneishi.co.jp/",
+  "title": "常石造船株式会社｜TSUNEISHI SHIPBUILDING Co.,Ltd.",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [
+   "G-PF0ER7MNQ0",
+   "G-CN73Q22N66"
+  ],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "採用",
+   "LINE",
+   "お問い合わせ"
+  ],
+  "sns": [
+   "https://www.instagram.com/tsuneishigroup/",
+   "https://www.tiktok.com/@tsuneishigroup",
+   "https://www.facebook.com/TsuneishiGroup/",
+   "https://www.youtube.com/@TsuneishiGroup"
+  ],
+  "recruit": [
+   "https://www.tsuneishi.co.jp/recruit/",
+   "https://www.tsuneishi.co.jp/recruit/graduate/",
+   "https://www.tsuneishi.co.jp/recruit/career/",
+   "https://www.tsuneishi.co.jp/recruit/diversity/",
+   "https://www.tsuneishi.co.jp/recruit/policy/",
+   "https://www.tsuneishi.co.jp//recruit/",
+   "https://www.tsuneishi.co.jp//recruit/graduate/",
+   "https://www.tsuneishi.co.jp//recruit/career/"
+  ],
+  "blocked_hosts": []
+ },
+ "https://www.dock.co.jp/": {
+  "url": "https://www.dock.co.jp/",
+  "status": 200,
+  "final_url": "https://www.dock.co.jp/",
+  "title": "広島・尾道の船舶修繕・修理｜向島ドック株式会社",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [
+   "G-DMYJ3LKJVZ"
+  ],
+  "ua": [
+   "UA-131079010-1"
+  ],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [
+   "0848440001"
+  ],
+  "line": [
+   "https://line.me/R/msg/text/?https://www.dock.co.jp/"
+  ],
+  "rsv": [],
+  "forms": 1,
+  "words": [
+   "採用",
+   "エントリー",
+   "インターン",
+   "LINE",
+   "お問い合わせ"
+  ],
+  "sns": [
+   "https://twitter.com/intent/tweet",
+   "https://www.facebook.com/sharer.php",
+   "https://line.me/R/msg/text/"
+  ],
+  "recruit": [
+   "https://www.dock.co.jp/recruit/",
+   "https://www.dock.co.jp/graduate/",
+   "https://www.dock.co.jp/career/",
+   "https://www.dock.co.jp/graduate-entry/",
+   "https://www.dock.co.jp/career-entry/"
+  ],
+  "blocked_hosts": []
+ },
+ "https://www.sanyo-gr.co.jp/": {
+  "url": "https://www.sanyo-gr.co.jp/",
+  "status": 502,
+  "final_url": "https://www.sanyo-gr.co.jp/",
+  "title": "",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [],
+  "sns": [],
+  "recruit": [],
+  "blocked_hosts": []
+ },
+ "https://sanwa-group.info/": {
+  "url": "https://sanwa-group.info/",
+  "status": 200,
+  "final_url": "https://www.sanwa-group.info/",
+  "title": "三和鉄構建設株式会社｜広島県尾道市",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [
+   "G-KGC0WLY4BN"
+  ],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "お問い合わせ"
+  ],
+  "sns": [
+   "https://www.instagram.com/sanwatekkoukensetsu/",
+   "https://youtu.be/9uGb-dwDGq0",
+   "https://www.instagram.com/p/DgernovnyTX/",
+   "https://www.instagram.com/p/DgJ87i4H4Th/",
+   "https://www.instagram.com/p/DgJ8zCdn7C_/",
+   "https://www.instagram.com/p/DgJ8nXxHyq4/",
+   "https://www.instagram.com/p/DgJ8gFJH26Q/",
+   "https://www.instagram.com/p/DgJ8Vujn0L-/"
+  ],
+  "recruit": [
+   "https://sanwa-group.info/recruit/"
+  ],
+  "blocked_hosts": [
+   "yt3.ggpht.com"
+  ]
+ },
+ "https://www.daiwakensetsu.co.jp/": {
+  "url": "https://www.daiwakensetsu.co.jp/",
+  "status": 200,
+  "final_url": "https://www.daiwakensetsu.co.jp/",
+  "title": "大和建設株式会社｜広島県福山市",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "採用",
+   "お問い合わせ"
+  ],
+  "sns": [
+   "https://www.facebook.com/profile.php",
+   "https://www.instagram.com/daiwakensetsu_fukuyama",
+   "https://www.instagram.com/imanoma_toricho",
+   "https://youtu.be/C88t_-v-kt8"
+  ],
+  "recruit": [
+   "https://www.daiwakensetsu.co.jp/recruit/"
+  ],
+  "blocked_hosts": [
+   "yt3.ggpht.com"
+  ]
+ },
+ "https://matsubara-gumi.co.jp/": {
+  "url": "https://matsubara-gumi.co.jp/",
+  "status": 200,
+  "final_url": "https://matsubara-gumi.co.jp/",
+  "title": "株式会社 松原組",
+  "meta_pixel_ids": [],
+  "meta_events": [],
+  "ga4": [
+   "G-KKMQ26WS9D"
+  ],
+  "ua": [],
+  "google_ads": [],
+  "gtm": [],
+  "line_tag": [],
+  "other_tags": [],
+  "tel": [],
+  "line": [],
+  "rsv": [],
+  "forms": 0,
+  "words": [
+   "採用"
+  ],
+  "sns": [
+   "https://youtu.be/anu1gjL8b8A",
+   "https://www.instagram.com/matsubaragumi/"
+  ],
+  "recruit": [
+   "https://matsubara-gumi.co.jp/recruit",
+   "https://matsubara-gumi.co.jp/recruit/keihin/",
+   "https://firstcreate.co.jp/recruit/",
+   "https://matsubara-gumi.co.jp/#recruit"
+  ],
+  "blocked_hosts": [
+   "matsubara-gumi.co.jp"
+  ]
+ }
+}
