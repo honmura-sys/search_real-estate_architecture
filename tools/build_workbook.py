@@ -365,7 +365,25 @@ for i,row in enumerate(S.PLAN):
 r+=1
 c=w9.cell(r,1,"※「読んだ」列（黄色）に日付や○を入れて進み具合を管理してください。リンクは2026年12月時点。有料のものは図書館や会社の購読を確認。"); c.font=Font(name=F,size=9,color="595959")
 
-wb._sheets.sort(key=lambda x:["使い方","目的とターゲット","ターゲット一覧","採用媒体の読み方","PEST","業界別 誰に・何のため","Meta広告事例","Meta広告_全件","ペルソナ","ジャーニー（広告主）","ジャーニー（エンドユーザー）","情報源"].index(x.title))
+import industry_targets as IT
+w10=wb.create_sheet("業界別ターゲット（調査）")
+c=w10.cell(1,1,"広告で誰を狙うか（業界別のまとめ）"); c.font=Font(name=F,bold=True,size=12)
+for i,row in enumerate(IT.SUMMARY,2):
+    for j,v in enumerate(row,1):
+        cc=w10.cell(i,j,v); cc.border=bd; cc.alignment=Alignment(wrap_text=True,vertical="top")
+        cc.font=Font(name=F,size=10,bold=(i==2),color="FFFFFF" if i==2 else "000000")
+        if i==2: cc.fill=hfill
+r0=len(IT.SUMMARY)+3
+c=w10.cell(r0,1,"詳細と根拠"); c.font=Font(name=F,bold=True,size=12)
+for i,row in enumerate([IT.HEAD]+IT.ROWS,r0+1):
+    for j,v in enumerate(row,1):
+        cc=w10.cell(i,j,v); cc.border=bd; cc.alignment=Alignment(wrap_text=True,vertical="top")
+        cc.font=Font(name=F,size=10,bold=(i==r0+1),color="FFFFFF" if i==r0+1 else "000000")
+        if i==r0+1: cc.fill=hfill
+        elif j==2 and v=="主ターゲット": cc.fill=PatternFill("solid",fgColor="F8CBAD")
+for j,wd in enumerate([18,24,36,48,40,40,14,40],1): w10.column_dimensions[get_column_letter(j)].width=wd
+
+wb._sheets.sort(key=lambda x:["使い方","目的とターゲット","業界別ターゲット（調査）","ターゲット一覧","採用媒体の読み方","PEST","業界別 誰に・何のため","Meta広告事例","Meta広告_全件","ペルソナ","ジャーニー（広告主）","ジャーニー（エンドユーザー）","情報源"].index(x.title))
 wb.active=1
 OUT=os.path.join(ROOT,"三原尾道福山_ターゲット一覧.xlsx")
 import news_sheets; news_sheets.add(wb,ROOT)
